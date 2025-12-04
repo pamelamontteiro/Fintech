@@ -1,0 +1,71 @@
+/* Define que o HTML e o BODY ocuparão 100% da altura da tela */
+html, body {
+    height: 100vh;
+}
+
+/* AUMENTA O LOGO EM 25% */
+/* Define largura relativa, limita um tamanho máximo e mantém proporção */
+.logo {
+    width: 125%;          /* aumenta 25% */
+    max-width: 110px;     /* evita que fique grande demais */
+    height: auto;         /* mantém proporção da imagem */
+}
+
+/* Define que o container principal herdará a altura total da tela */
+.container-fluid {
+    height: inherit;
+}
+
+/* A linha (row) também deve ocupar a altura total herdada */
+.row {
+    height: inherit;
+}
+
+/* Área esquerda da tela */
+/* Fundo roxo, texto branco e centralização do conteúdo */
+.left-side {
+    background: #7B3CFF;  /* Roxo */
+    color: white;
+    text-align: center;
+}
+
+/* Imagem ilustrativa do lado esquerdo */
+/* Limita a largura máxima a 80% para manter proporção */
+.illustration {
+    max-width: 80%;
+}
+
+/* Área direita da tela */
+/* Fundo cinza claro */
+.right-side {
+    background: #F5F5F5;
+}
+
+/* Botão com gradiente */
+/* Fundo em degradê, fonte forte e sem borda */
+.gradient-btn {
+    background: linear-gradient(90deg, #5A32F3, #8A4AFD); /* gradiente roxo */
+    border: none;                                         /* remove borda */
+    padding: 12px;                                        /* espaçamento interno */
+    font-size: 16px;                                      /* tamanho da fonte */
+    font-weight: 600;                                     /* fonte mais forte */
+}
+
+/* Efeito no botão ao passar o mouse */
+.gradient-btn:hover {
+    opacity: 0.9; /* leve escurecimento no hover */
+}
+
+/* Campos do formulário */
+/* Deixa com cantos arredondados e mais preenchimento interno */
+.form-control {
+    border-radius: 10px; /* bordas arredondadas */
+    padding: 10px;       /* espaço interno */
+}
+
+/* Rótulos dos campos */
+/* Ajusta a cor e peso da fonte */
+.form-label {
+    font-weight: 500; /* semi-negrito */
+    color: #666;      /* cinza suave */
+}
